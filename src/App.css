@@ -1,0 +1,111 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.app {
+  min-height: 100vh;
+  background: #cfcfcf;
+  display: flex;
+  flex-direction: column;
+}
+.header {
+  padding: 14px 20px;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  background: linear-gradient(to right, #7b0fa1, #0b1fd3);
+}
+.section {
+  padding: 10px;
+  flex: 1;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #cfcfcf;
+}
+
+th {
+  background: #1f73b7;
+  color: white;
+  padding: 10px;
+  text-align: left;
+}
+
+td {
+  padding: 8px 10px;
+  font-size: 14px;
+  border-bottom: 1px solid #b0b0b0;
+}
+
+tbody tr:nth-child(even) {
+  background: #e6e6e6;
+}
+
+tbody tr:hover {
+  background: #d4e4ff;
+}
+.viewIcon {
+  text-align: center;
+  cursor: pointer;
+  font-size: 18px;
+}
+.footer {
+  padding: 10px;
+  text-align: center;
+  color: white;
+  font-size: 13px;
+  background: linear-gradient(to right, #7b0fa1, #0b1fd3);
+}
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.popup {
+  width: 420px;
+  background: white;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+.popupHeader {
+  background: #2196f3;
+  padding: 10px;
+  text-align: right;
+}
+
+.popupHeader button {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+.popupSection {
+  padding: 15px;
+  font-size: 14px;
+}
+
+.popupSection p {
+  display: flex;
+  margin-bottom: 8px;
+}
+
+.popupSection span:first-child {
+  width: 110px;
+  font-weight: bold;
+}
+.popupFooter {
+  height: 10px;
+  background: #2196f3;
+}
+.popupFooter div {
+  height: 4px;
+  background: #1976d2;
+}
